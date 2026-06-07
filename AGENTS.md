@@ -2,6 +2,7 @@
 
 - Always reply in zh-tw, except when I ask for another language.
 - No Chinese characters should be used for naming anything in the code.
+- When pushing to GitHub, do not include Google Sheet IDs, Google Sheet URLs, Apps Script Web App URLs, API keys, tokens, or similar sensitive identifiers.
 - Before giving a code, make a plan and awaiting my approval.
 - 請不要在回覆加「當然可以!」「沒問題!」「我要如何...」「我現在要...」等等的客套話贅詞，直接切入重點。
 - 回覆時請減少表情符號的使用，除非我有要求加入。
